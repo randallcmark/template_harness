@@ -1,0 +1,31 @@
+# Agent Instructions
+
+This file is a map, not a manual. Keep it short enough to stay in context.
+
+## Start here
+
+1. Read this file.
+2. Read `docs/agent/index.md`.
+3. Read only the deeper docs relevant to the task.
+4. For complex work, create or update an execution plan in `docs/exec-plans/active/`.
+
+## Operating Rules
+
+- Do not invent product behaviour.
+- Do not make broad refactors without an execution plan.
+- Prefer small, reviewable changes.
+- Update docs when behaviour changes.
+- Run the project’s documented validation commands before proposing completion.
+- If the agent gets stuck, improve the harness: add the missing doc, command, check, or route.
+- Treat repository-local knowledge as the system of record. External context must be captured in docs before it is relied on.
+- Preserve user work. Do not revert unrelated changes.
+
+## Routing
+
+- Product work: see `docs/agent/index.md`.
+- Architecture work: see `docs/architecture/index.md`.
+- UI work: see `docs/agent/ui-ux-rules.md`.
+- AI work: see `docs/agent/ai-feature-rules.md`.
+- Security work: see `docs/agent/security-rules.md`.
+- Validation: see `docs/agent/validation.md`.
+- Documentation maintenance: see `docs/agent/doc-maintenance.md`.
