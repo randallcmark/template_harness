@@ -12,15 +12,17 @@ This directory tells agents how to work in this repository. Read this page first
 
 ## Task Routes
 
-- Product behavior: `docs/product/product-brief.md` and `docs/product/user-journeys.md`.
-- Architecture or dependency changes: `docs/architecture/index.md` and `docs/architecture/boundaries.md`.
-- Complex or multi-step work: `docs/agent/task-protocol.md` and `docs/exec-plans/template.md`.
-- UI work: `docs/agent/ui-ux-rules.md`.
-- AI or agentic features: `docs/agent/ai-feature-rules.md`.
-- Security-sensitive work: `docs/agent/security-rules.md`.
-- Validation: `docs/agent/validation.md`.
-- Documentation changes: `docs/agent/doc-maintenance.md`.
-- Cleanup and quality work: `docs/quality/quality-score.md` and `docs/quality/technical-debt.md`.
+| Task Type | Start With | Usually Update |
+| --- | --- | --- |
+| Product behavior | `docs/product/product-brief.md` | Product docs, tests, validation |
+| Architecture or dependency changes | `docs/architecture/index.md` | ADR, boundaries, validation |
+| Complex or multi-step work | `docs/agent/task-protocol.md` | Execution plan, relevant src |
+| Add UI workflow | `docs/agent/ui-ux-rules.md` | User journeys, UI tests or smoke path |
+| Add AI feature | `docs/agent/ai-feature-rules.md` | Prompts, evals, schemas, safety docs |
+| Fix security issue | `docs/agent/security-rules.md` | Tests, ADR if posture changes |
+| Improve validation | `docs/agent/validation.md` | Scripts, CI, technical debt |
+| Documentation changes | `docs/agent/doc-maintenance.md` | The changed doc, validation script |
+| Clean up drift | `docs/quality/technical-debt.md` | Quality score, validation checks |
 
 ## Default Workflow
 

@@ -22,10 +22,13 @@ This file is a map, not a manual. Keep it short enough to stay in context.
 
 ## Routing
 
-- Product work: see `docs/agent/index.md`.
-- Architecture work: see `docs/architecture/index.md`.
-- UI work: see `docs/agent/ui-ux-rules.md`.
-- AI work: see `docs/agent/ai-feature-rules.md`.
-- Security work: see `docs/agent/security-rules.md`.
-- Validation: see `docs/agent/validation.md`.
-- Documentation maintenance: see `docs/agent/doc-maintenance.md`.
+For a full routing table see `docs/agent/index.md`. Quick reference:
+
+- Product work → `docs/product/`
+- Architecture work → `docs/architecture/`
+- UI work → `docs/agent/ui-ux-rules.md`
+- AI work → `docs/agent/ai-feature-rules.md`
+- Security work → `docs/agent/security-rules.md`
+- Validation → `docs/agent/validation.md`
+- Docs maintenance → `docs/agent/doc-maintenance.md`
+- Quality cleanup → `docs/quality/`
