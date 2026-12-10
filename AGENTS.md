@@ -32,3 +32,5 @@ For a full routing table see `docs/agent/index.md`. Quick reference:
 - Validation → `docs/agent/validation.md`
 - Docs maintenance → `docs/agent/doc-maintenance.md`
 - Quality cleanup → `docs/quality/`
+- Harness v2 proposal → `docs/harness/v2-proposal.md`
+- EGM method and skills → `docs/harness/egm-method.md`, `skills/`, `agents/`

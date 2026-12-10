@@ -23,6 +23,8 @@ This directory tells agents how to work in this repository. Read this page first
 | Improve validation | `docs/agent/validation.md` | Scripts, CI, technical debt |
 | Documentation changes | `docs/agent/doc-maintenance.md` | The changed doc, validation script |
 | Clean up drift | `docs/quality/technical-debt.md` | Quality score, validation checks |
+| Harness v2 proposal | `docs/harness/v2-proposal.md` | Harness docs, skills, personas |
+| EGM method and skills | `docs/harness/egm-method.md` | `skills/`, `agents/` |
 
 ## Default Workflow
 

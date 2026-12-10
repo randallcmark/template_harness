@@ -22,6 +22,9 @@ Do not copy this template and leave placeholders in place. A stale or vague harn
 - `docs/product/`: product truths, user journeys, and behavior contracts.
 - `docs/exec-plans/`: active and completed execution plans.
 - `docs/quality/`: recurring quality reviews and technical debt.
+- `docs/harness/`: harness v2 proposal and the Elephant-Goldfish method.
+- `skills/`: EGM skill definitions (one `SKILL.md` per skill).
+- `agents/`: EGM persona definitions.
 - `scripts/`: mechanical checks that keep the harness honest.
 
 ## Adoption Sequence
