@@ -1,0 +1,19 @@
+# Workflow
+
+## Choose the smallest sufficient process
+- **Routine**: fix, inspect diff, validate affected behavior and required CI. No mandatory plan or independent review. A concise PR is enough.
+- **Feature**: one lead resolves interface, scope and observable acceptance; creates an execution contract if multiple steps or handoffs; delegates only independent work. Implement, integrate and exercise user path.
+- **High risk**: new architectural/security/data-loss boundaries, migration or expensive irreversible change. Record alternatives and constraints; use one or two narrowly focused independent reviewers when justified. Set review budget, resolve material findings and request owner decisions where necessary. A reviewer cannot authorize real deployment or destruction.
+
+Escalate mode when evidence changes risk. The owner can choose a mode or budget. Routine reversible decisions, local/disposable tests, branch edits and draft PRs within approved scope need no approval at each step. Existing project approval rules still apply. A brief alone is not authority for an irreversible operation.
+
+## Acceptance and completion
+Define the real user outcome before choosing a convenient implementation. Identify one direct acceptance path plus appropriate regression checks; use existing commands and CI. For a UI, exercise the user-facing workflow, not merely an underlying renderer or endpoint. For an API, use the real integration boundary where feasible. If environment access prevents a real test, report it as unverified and state the precise remaining action. Don't replace proof with a scripted demonstration unrelated to the actual product. Passing an intermediate check is not a handoff. Finish the approved outcome or record a genuine blocker. Local disposable test data can be removed after preserving useful evidence; do not delete pre-existing resources. Keep implementation and relevant docs aligned, and record technical debt rather than silently expanding scope.
+
+## Budget and continuation
+For multi-step tasks agree bounded effort (elapsed time, available quota if known, plus retry/review cap). Default to at most two materially distinct repair attempts after a repeatable blocker and one focused review pass plus targeted recheck of unresolved material findings. A new concrete diagnosis may justify adjusting within the existing budget; do not repeatedly re-run equivalent operations. Unknown token usage is unknown, not zero. If budget is reached, push scoped progress and report what would unblock. Codex Goals, if actually supported by the session, can carry the accepted execution contract; otherwise maintain it on the PR branch and continue using the normal session. No external scheduler required.
+
+## State and recovery
+GitHub issue: requested outcome, owner, status (ready/running, waiting for owner, blocked, reviewable, complete), next action and links. Branch/PR: current exact revision, checks and editable evidence in approved private storage. Repo docs: product requirements, architecture interfaces, decisions and reproducible commands. AIPCS may retain source-linked, domain-specific rationale, superseded decisions and reusable lessons; never secrets, private raw transcripts, duplicated work state, or unverified claims presented as accepted truth. If unavailable, continue using the repository; do not invent a memory write. Record meaningful progress in the issue/branch rather than every command. New agents should recover from the accepted docs, issue and pushed revision without needing old chats or laptop state.
+
+At handoff report: status, branch/PR and exact revision, direct acceptance results, missing checks, open decision (with recommendation) or technical blocker, next action. Ask the owner only for the slice requiring authorization; continue other independent work. Reviewable is not merged; merged is not deployed; record observed state.

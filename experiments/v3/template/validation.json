@@ -1,0 +1,17 @@
+{
+  "setup": {
+    "status": "unconfigured"
+  },
+  "build": {
+    "status": "unconfigured"
+  },
+  "check": {
+    "status": "unconfigured"
+  },
+  "test": {
+    "status": "unconfigured"
+  },
+  "smoke": {
+    "status": "unconfigured"
+  }
+}
