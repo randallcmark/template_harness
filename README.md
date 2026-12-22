@@ -78,3 +78,7 @@ A project is ready to use this harness when:
 - `docs/agent/validation.md` contains commands that work on a clean checkout.
 - Current known gaps are recorded in `docs/quality/technical-debt.md`.
 - No `TODO(project)` markers remain in product or architecture docs.
+
+## Optional experimental v3
+
+Try the [standalone experimental harness](experiments/v3/README.md) in a separate project or trial worktree. The existing root v1/v2 adoption and validation are unchanged.
